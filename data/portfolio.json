@@ -1,0 +1,171 @@
+{
+  "personalInfo": {
+    "greeting": "Hello, I'm",
+    "name": "Antoneth C. Lecera",
+    "fullName": "Antoneth Custodio Lecera",
+    "title": "BSIT Student | Aspiring Software & Web Developer",
+    "tagline": "I build practical web applications with clean interfaces and well-structured databases.",
+    "school": "Caraga State University",
+    "expectedGraduation": "2028",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait of Antoneth C. Lecera wearing a blue collared shirt against a plain white background",
+    "primaryButton": {
+      "label": "View My Projects",
+      "target": "#projects"
+    },
+    "secondaryButton": {
+      "label": "Contact Me",
+      "target": "#contact"
+    }
+  },
+  "heroStats": [
+    {
+      "label": "Featured projects",
+      "metric": "projectsCount"
+    },
+    {
+      "label": "Skills & tools",
+      "metric": "skillsCount"
+    },
+    {
+      "label": "Expected graduation",
+      "metric": "graduationYear"
+    }
+  ],
+  "about": {
+    "background": "I am Antoneth Custodio Lecera, a Bachelor of Science in Information Technology student at Caraga State University. I work across web development, UI/UX prototyping, relational databases (MySQL and PostgreSQL), backend APIs, and computer vision.",
+    "interestsHeading": "Interests",
+    "interests": [
+      "Web development and UI design",
+      "Relational databases (MySQL)",
+      "Backend APIs",
+      "Computer vision",
+      "Creative writing",
+      "Poetry",
+      "Reading fiction"
+    ],
+    "goalsHeading": "Goals",
+    "goals": "After graduating, I want to build practical, reliable software and web systems as a Software or Web Developer, while growing across application development and data management.",
+    "backgroundHeading": "Background"
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/antonethlecera",
+      "icon": "github"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/antoneth.lecera.05",
+      "icon": "facebook"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend & UI/UX",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Nuxt 3",
+        "Tailwind CSS",
+        "Figma"
+      ]
+    },
+    {
+      "category": "Backend & Databases",
+      "items": [
+        "PHP",
+        "NestJS",
+        "Prisma",
+        "MySQL",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "category": "AI & Computer Vision",
+      "items": [
+        "Python",
+        "PyTorch",
+        "OpenCV"
+      ]
+    },
+    {
+      "category": "Tools & Networking",
+      "items": [
+        "Postman",
+        "XAMPP",
+        "VS Code",
+        "MySQL Workbench",
+        "pgAdmin",
+        "Cisco Packet Tracer"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "UniMerch CSU",
+      "type": "Frontend & Working Figma Prototype",
+      "description": "Designed an interactive, working prototype in Figma and developed the frontend interface for a centralized merchandise pre-order web system serving nine student organizations at Caraga State University.",
+      "image": "images/project1.jpg",
+      "imageAlt": "UniMerch CSU homepage design with the headline 'Wear your pride. Support your university.' over a photo of the Caraga State University campus building",
+      "technologies": [
+        "Figma",
+        "UI/UX Design",
+        "Frontend"
+      ],
+      "link": "",
+      "linkLabel": "View project"
+    },
+    {
+      "title": "SIM-NS System (Tri-Yearly Salary Increment Tracking)",
+      "type": "Working Figma Prototype & QA Testing",
+      "description": "Created a high-fidelity, working interactive prototype in Figma for an HR employee system that tracks tri-yearly (3-year) salary increments, and conducted quality assurance (QA) testing to validate system workflows.",
+      "image": "images/project2.jpg",
+      "imageAlt": "SIM-NS dashboard design showing navigation tabs, employee statistics, and quick action buttons",
+      "technologies": [
+        "Figma",
+        "UI/UX Design",
+        "QA Testing"
+      ],
+      "link": "https://www.figma.com/proto/6wliyUXxF0DQRnRmzq58QM/SIM-NS-SYSTEM?node-id=56-127&t=OSpufGGiq0SmqRCc-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=40%3A73",
+      "linkLabel": "View Figma prototype"
+    },
+    {
+      "title": "Campus Task & Study Tracker",
+      "type": "Full-Stack Web Application",
+      "status": "In Progress",
+      "description": "Currently developing a web-based task and study management application that uses MySQL for relational data storage. It is made for Caraga State University students to organize coursework, deadlines, and academic schedules.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Illustrative design mockup of the Campus Task & Study Tracker showing a coursework list, a schedule calendar, and task counts. It is a mockup, not a final screenshot.",
+      "technologies": [
+        "MySQL",
+        "Full-Stack"
+      ],
+      "link": "",
+      "linkLabel": "View project"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "years": "2024 - 2028 (Expected)",
+      "description": "Currently studying information technology, with coursework and projects in web development, databases, and computer vision."
+    },
+    {
+      "institution": "Agusan Pequeño National High School",
+      "program": "Senior High School - General Academic Strand (GAS)",
+      "years": "2022 - 2024",
+      "description": "Completed senior high school under the General Academic Strand."
+    }
+  ],
+  "contact": {
+    "message": "Have a question, a project idea, or want to collaborate? Send me an email, or find me on GitHub and Facebook.",
+    "email": "antoneth.lecera@carsu.edu.ph",
+    "heading": "Let's talk."
+  },
+  "footer": {
+    "note": "Built with HTML, CSS, JavaScript, and JSON."
+  }
+}

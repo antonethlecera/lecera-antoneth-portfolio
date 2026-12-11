@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a id="brand" class="brand" href="#home">Portfolio</a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="btn btn-outline btn-sm" type="button">
+        Light Mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="section hero-section" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p id="hero-greeting" class="hero-greeting"></p>
+          <h1 id="hero-name" class="hero-name"></h1>
+          <p id="hero-title" class="hero-title"></p>
+          <p id="hero-tagline" class="hero-tagline"></p>
+
+          <div id="hero-buttons" class="hero-buttons"></div>
+          <ul id="hero-social" class="social-list" aria-label="Social links"></ul>
+        </div>
+
+        <figure id="hero-portrait" class="hero-portrait"></figure>
+      </div>
+
+      <div class="container">
+        <ul id="hero-stats" class="stats-strip" aria-label="Quick highlights"></ul>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">About Me</p>
+          <h2 id="about-heading" class="section-title">Background &amp; Goals</h2>
+        </div>
+
+        <div class="about-grid">
+          <article id="about-background-card" class="card"></article>
+          <article id="about-details-card" class="card"></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Skills</p>
+          <h2 id="skills-heading" class="section-title">Tools &amp; Technologies</h2>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Projects</p>
+          <h2 id="projects-heading" class="section-title">Projects</h2>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Education</p>
+          <h2 id="education-heading" class="section-title">Academic Background</h2>
+        </div>
+
+        <ol id="education-list" class="timeline-list"></ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+        </div>
+
+        <div id="contact-box" class="contact-box card"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    <div id="footer-inner" class="container footer-inner"></div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>
+    Top
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
